@@ -25,10 +25,13 @@ export default buildConfig({
     outputFile: path.resolve(dirname, 'payload-types.ts'),
   },
   db: postgresAdapter({
-    pool: {
-      connectionString: process.env.DATABASE_URL || '',
-    },
-  }),
+  pool: {
+    connectionString: process.env.DATABASE_URL,
+  },
+  schemaName: 'payload',
+  push: false,
+  disableCreateDatabase: true,
+}),
   sharp,
   plugins: [],
 })
