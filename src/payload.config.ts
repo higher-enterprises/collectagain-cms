@@ -16,6 +16,7 @@ export default buildConfig({
   admin: {
     user: Users.slug,
     meta: { titleSuffix: ' | Collect Again' },
+    components: { beforeDashboard: ['/components/EditorialDashboard'] },
     importMap: {
       baseDir: path.resolve(dirname),
     },

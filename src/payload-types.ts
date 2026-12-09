@@ -266,6 +266,10 @@ export interface Era {
   id: number;
   title: string;
   slug: string;
+  canonicalResourceId?: string | null;
+  categorySlug?: string | null;
+  scheme?: string | null;
+  approved?: boolean | null;
   startYear?: number | null;
   endYear?: number | null;
   description?: string | null;
@@ -566,6 +570,10 @@ export interface CategoriesSelect<T extends boolean = true> {
 export interface ErasSelect<T extends boolean = true> {
   title?: T;
   slug?: T;
+  canonicalResourceId?: T;
+  categorySlug?: T;
+  scheme?: T;
+  approved?: T;
   startYear?: T;
   endYear?: T;
   description?: T;
